@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">dearminekim</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+         <li class="dropdown">
+          <a href="service.html">My Service ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="service/branding.html">Branding</a></li>
+            <li><a href="service/colorgrading.html">Color Grading</a></li>
+            <li><a href="service/photography.html">Photography</a></li>
+          </ul>
+        </li>
+        <li><a href="skill.html">My Skill</a></li>
+        <li class="dropdown">
+          <a href="#">Project ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="project/cigarettes.html">Cigarettes After Sex</a></li>
+            <li><a href="project/noire.html">Noire Brand</a></li>
+            <li><a href="project/toado.html">Final Sem 1: Tỏa Dó</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- INTRO SECTION -->
+  <section class="service-intro fade">
+    <h1>What I Do</h1>
+    <p>
+      I help brands and individuals tell their stories through visuals.<br>
+      With a background in graphic design, visual storytelling, and post-production,<br>
+      I offer creative services that focus on emotion, identity, and aesthetics.
+    </p>
+    <h3 class="tagline">Design that breathes. Images that remember. Colors that speak.</h3>
+  </section>
+
+  <!-- SERVICE GRID -->
+  <section class="service-grid">
+    <div class="service-card fade">
+      <img src="images/branding.jpg" alt="Branding">
+      <h2>Branding</h2>
+      <p>Visual identity that reflects the soul of your brand.</p>
+      <a href="service/branding.html" class="btn">Learn more</a>
+    </div>
+
+    <div class="service-card fade">
+      <img src="images/photography.jpg" alt="Photography">
+      <h2>Photography</h2>
+      <p>Conceptual photography with mood and emotional storytelling.</p>
+      <a href="service/photography.html" class="btn">Learn more</a>
+    </div>
+
+    <div class="service-card fade">
+      <img src="images/colorgrading.jpg" alt="Color Grading">
+      <h2>Color Grading</h2>
+      <p>Film-inspired visuals and cinematic tones that feel like memory.</p>
+      <a href="service/colorgrading.html" class="btn">Learn more</a>
+    </div>
+  </section>
+
+  <!-- WHY WORK WITH ME -->
+  <section class="why fade">
+    <h2>Why Work With Me</h2>
+    <div class="why-list">
+      <div>Emotion-first approach</div>
+      <div>Conceptual storytelling</div>
+      <div>Cultural sensitivity</div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta fade">
+    <h2>Ready to build something meaningful together?</h2>
+    <a href="contact.html" class="btn btn-light">Get in touch</a>
+  </section>
+
+
+  <!-- Fade-In Script -->
+  <script>
+    const fadeEls = document.querySelectorAll(".fade");
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    });
+
+    fadeEls.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <h2 class="footer-title">Contact</h2>
+      <p>177 Truong Dinh, Nhieu Loc Ward, Hochiminh City</p>
+      <p>+84 12 345 67 89</p>
+      <p>dearminekim@gmail.com</p>
+    </div>
+
+    <div class="footer-right">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.3608204939937!2d106.67819957587974!3d10.783652289365623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f2941c3b021%3A0x2d20bba6ad65b170!2zMTc3IFRyxrDGoW5nIMSQ4buLbmgsIFBoxrDhu51uZyA5LCBRdeG6rW4gMywgVGjDoG5oIHBo4buRIEjhu5MgQ2jDrSBNaW5oIDcwMDAwMCwgVmlldG5hbQ!5e0!3m2!1sen!2s!4v1762737338153!5m2!1sen!2s" 
+      width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</footer>
+</html>
